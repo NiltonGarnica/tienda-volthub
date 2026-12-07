@@ -1,6 +1,6 @@
 # VoltHub (Electrónica)
 
-Tienda estática de demostración para el proyecto [E-Commerce Aggregator](https://github.com/NiltonGarnica/ecommerce-aggregator). Se publica con GitHub Pages y el ETL en Go la lee con Lightpanda.
+Tienda estática de demostración para el proyecto [Agregador de Compras](https://github.com/NiltonGarnica/agregador-compras-go). Se publica con GitHub Pages y el ETL en Go la lee con Lightpanda.
 
 ## Catálogo en el DOM
 
